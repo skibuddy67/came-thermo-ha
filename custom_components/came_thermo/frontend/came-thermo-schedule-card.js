@@ -843,7 +843,7 @@ if (!window.customCards.some((card) => card.type === "came-thermo-schedule-card"
       "On/off weekly program of a CAME chronothermostat, as a 24 hour dial.",
     preview: false,
     documentationURL:
-      "https://github.com/PirateTokenThemeSong/came-thermo-ha/blob/master/docs/schedule-card.md",
+      "https://github.com/skibuddy67/came-thermo-ha/blob/master/docs/schedule-card.md",
   });
 }
 

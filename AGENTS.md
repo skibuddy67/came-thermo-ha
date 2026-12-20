@@ -128,7 +128,7 @@ After **every** change:
 
 Do not batch unrelated work; do not leave the tree dirty when you stop.
 
-This repo is configured locally for the `PirateTokenThemeSong` account:
+This repo is configured locally for the `skibuddy67` account:
 `user.name`, `user.email`, the token store for `origin`, and
 `commit.gpgsign=false`. Signing is off on purpose — that account has no signing
 key registered and the global GPG key belongs to a different identity, so do not

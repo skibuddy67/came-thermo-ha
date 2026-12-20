@@ -1,13 +1,13 @@
 {
   "domain": "came_thermo",
   "name": "CAME Thermostat",
-  "codeowners": ["@PirateTokenThemeSong"],
+  "codeowners": ["@skibuddy67"],
   "config_flow": true,
   "dependencies": ["http"],
-  "documentation": "https://github.com/PirateTokenThemeSong/came-thermo-ha",
+  "documentation": "https://github.com/skibuddy67/came-thermo-ha",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/PirateTokenThemeSong/came-thermo-ha/issues",
+  "issue_tracker": "https://github.com/skibuddy67/came-thermo-ha/issues",
   "requirements": [],
   "version": "1.2.1"
 }
